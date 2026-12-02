@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Same name as the live deployment (smart-falah-tools.ihaatem8.workers.dev) so `wrangler deploy` updates it in place.
+  "name": "smart-falah-tools",
+  "compatibility_date": "2026-09-01",
+  // Phase 0 is static-only: no Worker script, no D1/R2/KV bindings yet.
+  "assets": {
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
